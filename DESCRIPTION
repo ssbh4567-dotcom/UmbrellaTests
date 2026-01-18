@@ -1,0 +1,27 @@
+Package: UmbrellaTests
+Type: Package
+Title: Asymptotic and Bootstrap Tests for Umbrella Alternatives in One-Way ANOVA
+Version: 0.1.0
+Authors@R: 
+    person("Subha", "Halder",
+           email = "sb.halder123456@gmail.com",
+           role = c("aut", "cre"))
+Description:
+    Implements three tests (AsyUmax, T1, and T2) for testing equality
+    of means against unimodal (umbrella-shaped) alternatives in
+    heteroscedastic one-way ANOVA models. The test statistics are
+    constructed from standardized adjacent mean differences, with the
+    unimodal peak either supplied or estimated using weighted isotonic
+    regression. Critical values are obtained either from the asymptotic
+    distribution or via parametric bootstrap resampling under the
+    null hypothesis. T1 uses the mean of standardized adjacent differences,
+    T2 uses the maximum between the peak and boundary groups, and AsyUmax
+    uses the maximum over all adjacent differences.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports:
+    MASS,
+    stats,
+    Iso
+RoxygenNote: 7.3.3
